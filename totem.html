@@ -445,6 +445,30 @@ html, body {
     100% { transform: translateX(-100%); }
 }
 
+/* ── Riga aule libere ────────────────────────────────────────────────────── */
+.totem-aule-libere {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 2px 20px;
+    flex-shrink: 0;
+    padding: 7px 24px;
+    background: #dcfce7;
+    border-top: 2px solid #86efac;
+    color: #14532d;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.totem-aule-libere.hidden {
+    display: none;
+}
+
+.totem-aule-libere strong {
+    text-transform: uppercase;
+    font-size: 1.05rem;
+}
+
 /* ── Indicatore slide ────────────────────────────────────────────────────── */
 .slide-indicators {
     display: flex;
@@ -604,6 +628,9 @@ html, body {
         <!-- ═══ INDICATORI SLIDE ═══ -->
         <div class="slide-indicators" id="slideIndicators"></div>
 
+        <!-- ═══ AULE LIBERE ═══ -->
+        <div class="totem-aule-libere hidden" id="auleLibere"></div>
+
         <!-- ═══ FOOTER TICKER ═══ -->
         <footer class="totem-footer hidden" id="totemFooter">
             <div class="ticker-container">
@@ -640,6 +667,7 @@ html, body {
                 //   ?cambio=HH:MM  ora di cambio turno, predefinita 14:00 (decide dall'ora di inizio della lezione)
                 turno: (getParam('turno') || 'auto').toLowerCase(),
                 cambio_turno: /^\d{1,2}:\d{2}$/.test(getParam('cambio') || '') ? getParam('cambio').padStart(5, '0') : '14:00',
+                auleLibere: getParam('aule_libere') !== '0', // ?aule_libere=0 nasconde la riga delle aule libere
                 vista_fissa: getParam('vista'), // 'aule', 'corsi', 'adesso', 'sostituzioni', anche in sequenza (corsi,sostituzioni) o null (tutte)
             };
 
@@ -653,6 +681,7 @@ html, body {
             let currentSlide = 0;
             let rotationTimer = null;
             let dati = null;
+            let orarioRaw = null; // JSON originale, per la riga delle aule libere
 
             // ── Utility ──────────────────────────────────────────────────────────────
 
@@ -960,6 +989,8 @@ html, body {
                     if (!respOrario.ok) throw new Error('HTTP ' + respOrario.status);
                     const raw = await respOrario.json();
                     dati = adattaJson(raw);
+                    orarioRaw = raw;
+                    aggiornaAuleLibere(); // prima delle slide, che si adattano all'altezza rimasta
 
                     if (respCom && respCom.ok) {
                         const rawCom = await respCom.json();
@@ -976,6 +1007,64 @@ html, body {
                 } catch (err) {
                     console.error('Errore caricamento dati:', err);
                 }
+            }
+
+            /**
+             * Riga fissa con le aule libere nell'ora in corso (o nella prossima di oggi).
+             * Stesse regole della scheda "Aule libere" del portale (github-portal/index.html).
+             */
+            function aggiornaAuleLibere() {
+                const riga = document.getElementById('auleLibere');
+                const html = CONFIG.auleLibere && orarioRaw ? htmlAuleLibere(orarioRaw) : '';
+                riga.innerHTML = html;
+                riga.classList.toggle('hidden', !html);
+            }
+
+            function htmlAuleLibere(raw) {
+                const aule = raw.aule_proponibili || [];
+                const now = new Date();
+                const oggi = [now.getFullYear(), String(now.getMonth() + 1).padStart(2, '0'),
+                    String(now.getDate()).padStart(2, '0')].join('-');
+                const ora = now.toTimeString().slice(0, 5);
+                if (!aule.length || (raw.festivita || []).includes(oggi)) return '';
+
+                let valido = null;
+                (raw.orari || []).forEach(function(o) {
+                    if (o.dal <= oggi && (!o.al || o.al >= oggi)) valido = o;
+                });
+                const lezioni = [];
+                (valido ? valido.corsi : []).forEach(function(c) {
+                    c.lezioni.forEach(function(l) {
+                        if (normalizzaGiorno(l.giorno) === GIORNO_CODE[now.getDay()]) lezioni.push(l);
+                    });
+                });
+
+                // Ora in corso o prossima; a lezioni finite la riga scompare
+                const fascia = lezioni.filter(function(l) { return l.a > ora; })
+                    .sort(function(x, y) { return x.da.localeCompare(y.da) || x.a.localeCompare(y.a); })[0];
+                if (!fascia) return '';
+
+                const occupate = {};
+                let incerta = false; // una lezione senza aula indicata potrebbe essere in una di queste
+                const occupa = function(aula, l) {
+                    if (l.da >= fascia.a || l.a <= fascia.da) return;
+                    if (aula) occupate[aula] = true;
+                    else incerta = true;
+                };
+                lezioni.forEach(function(l) {
+                    occupa(l.aula, l);
+                    if (l.tipo === 'divisa') occupa(l.aula2, l);
+                });
+                (raw.sostituzioni || []).forEach(function(s) {
+                    if (s.data === oggi && s.aula) occupa(s.aula, s);
+                });
+
+                const libere = aule.map(function(a) { return a.nome; })
+                    .filter(function(n) { return !occupate[n]; })
+                    .sort(function(x, y) { return x.localeCompare(y, 'it', { numeric: true }); });
+                return '<strong>Aule libere ' + escHtml(fascia.da + '–' + fascia.a) + '</strong><span>' +
+                    (libere.length ? libere.map(escHtml).join(' · ') : 'nessuna') +
+                    (incerta && libere.length ? ' <small>(da verificare)</small>' : '') + '</span>';
             }
 
             function aggiornaTicker(testi) {
@@ -1608,6 +1697,8 @@ html, body {
 
                 // Refresh dati periodico
                 setInterval(caricaDati, CONFIG.dataRefresh);
+                // Cambio dell'ora senza aspettare il refresh dei dati
+                setInterval(aggiornaAuleLibere, 15000);
             }
 
             // Avvia quando il DOM è pronto
