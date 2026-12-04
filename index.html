@@ -382,6 +382,42 @@
       padding: .1rem .45rem;
     }
 
+    /* ── Aule libere ───────────────────────────────────────────────────────── */
+    .aule-filtri {
+      display: flex;
+      gap: .6rem;
+      padding: .75rem 1rem;
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+    }
+    .aule-filtri label { flex: 1; min-width: 0; font-size: .72rem; font-weight: 700; color: var(--text-sub); }
+    .aule-filtri select {
+      display: block;
+      width: 100%;
+      margin-top: .2rem;
+      padding: .5rem .6rem;
+      border: 1.5px solid #c8d8ea;
+      border-radius: .5rem;
+      background: var(--bg);
+      color: var(--text-main);
+      font-family: inherit;
+      font-size: 1rem;
+    }
+    .aula-item { cursor: default; gap: .75rem; }
+    .aula-item small { display: block; font-weight: 400; font-size: .77rem; color: var(--text-sub); }
+    .aula-fino {
+      flex-shrink: 0;
+      font-size: .78rem;
+      font-weight: 600;
+      color: #166534;
+      background: #dcfce7;
+      border: 1px solid #86efac;
+      border-radius: 1rem;
+      padding: .15rem .6rem;
+    }
+    .aule-nota { padding: .75rem 1.25rem; font-size: .78rem; color: var(--text-sub); line-height: 1.45; }
+    .aule-nota.avviso { background: #fff7ed; color: #9a3412; border-bottom: 1px solid #fed7aa; }
+
     /* ── Messaggi ──────────────────────────────────────────────────────────── */
     .empty-msg {
       text-align: center;
@@ -419,12 +455,13 @@
 <div class="tab-bar">
   <button class="tab-btn active" id="tab-docenti" onclick="switchTab('docenti')">&#128100; Docenti</button>
   <button class="tab-btn"        id="tab-corsi"   onclick="switchTab('corsi')">&#127979; Corsi</button>
+  <button class="tab-btn"        id="tab-aule"    onclick="switchTab('aule')" style="display:none">&#128682; Aule libere</button>
 </div>
 
 <!-- Vista lista -->
 <div id="lista-view">
   <div id="sost-banner"></div>
-  <div class="search-wrap">
+  <div class="search-wrap" id="search-wrap">
     <input type="search" id="search-input" placeholder="Cerca…" oninput="filterList()" autocomplete="off">
   </div>
   <div class="entity-list" id="entity-list"></div>
@@ -472,6 +509,9 @@ async function loadData() {
     document.getElementById('footer-ts').textContent = fmtDate + ' alle ' + fmtTime;
     document.getElementById('update-footer').style.display = 'block';
 
+    // Con un JSON senza elenco aule la scheda resta nascosta
+    document.getElementById('tab-aule').style.display = (orario.aule_proponibili || []).length ? '' : 'none';
+
     renderSostBanner();
     renderList();
   } catch (e) {
@@ -483,10 +523,10 @@ async function loadData() {
 }
 
 /* ── Sostituzioni docenti (valide da oggi in avanti) ───────────────────── */
-function isoOggi() {
-  const d = new Date();
+function isoData(d) {
   return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
 }
+function isoOggi() { return isoData(new Date()); }
 
 function sostAttive() {
   const oggi = isoOggi();
@@ -545,6 +585,9 @@ function switchTab(tab) {
   currentTab = tab;
   document.getElementById('tab-docenti').classList.toggle('active', tab === 'docenti');
   document.getElementById('tab-corsi').classList.toggle('active',   tab === 'corsi');
+  document.getElementById('tab-aule').classList.toggle('active',    tab === 'aule');
+  document.getElementById('search-wrap').style.display = tab === 'aule' ? 'none' : '';
+  document.getElementById('sost-banner').style.display = tab === 'aule' ? 'none' : '';
   document.getElementById('search-input').value = '';
   showList();
   renderList();
@@ -553,6 +596,7 @@ function switchTab(tab) {
 /* ── Lista ─────────────────────────────────────────────────────────────── */
 function renderList() {
   if (!orario) return;
+  if (currentTab === 'aule') return renderAule();
   const q      = document.getElementById('search-input').value.toLowerCase().trim();
   const data   = orario[currentTab];
   const items  = q ? data.filter(e => e.nome.toLowerCase().includes(q)) : data;
@@ -729,6 +773,118 @@ window.scrollToToday = function() {
   if (c) c.style.maxHeight = c.scrollHeight + 'px';
   todayEl.scrollIntoView({behavior:'smooth', block:'start'});
 };
+
+/* ── Aule libere ───────────────────────────────────────────────────────── */
+const GIORNI_JS = ['DOM','LUN','MAR','MER','GIO','VEN','SAB'];
+let auleScelta = null;   // {data, fascia} scelti a mano; null = adesso (o prossima ora di lezione)
+
+/* Lezioni di una data: vale l'ultimo orario che la copre (come nel totem) */
+function lezioniDelGiorno(iso) {
+  if ((orario.festivita || []).includes(iso)) return [];
+  const giorno = GIORNI_JS[new Date(iso + 'T12:00:00').getDay()];
+  let valido = null;
+  (orario.orari || []).forEach(o => { if (o.dal <= iso && (!o.al || o.al >= iso)) valido = o; });
+  return valido ? valido.corsi.flatMap(c => c.lezioni).filter(l => l.giorno === giorno) : [];
+}
+
+function fasceDelGiorno(iso) {
+  return [...new Set(lezioniDelGiorno(iso).map(l => l.da + '-' + l.a))].sort();
+}
+
+/* Prossimi giorni con lezioni, oggi compreso */
+function giorniConLezioni() {
+  const out = [];
+  const d = new Date();
+  d.setHours(12, 0, 0, 0);
+  for (let i = 0; i < 14 && out.length < 6; i++, d.setDate(d.getDate() + 1)) {
+    const iso = isoData(d);
+    if (fasceDelGiorno(iso).length) out.push(iso);
+  }
+  return out;
+}
+
+/* Aule libere per tutta la fascia, ciascuna con l'ora fino a cui resta libera.
+   `incerte` = lezioni in quella fascia senza aula indicata nell'orario. */
+function auleLibere(iso, fascia) {
+  const [da, a]  = fascia.split('-');
+  const impegni  = {};
+  let incerte    = 0;
+  const occupa   = (aula, l) => {
+    if (aula) (impegni[aula] = impegni[aula] || []).push(l);
+    else if (l.da < a && l.a > da) incerte++;
+  };
+  lezioniDelGiorno(iso).forEach(l => {
+    occupa(l.aula, l);
+    if (l.tipo === 'divisa') occupa(l.aula2, l);
+  });
+  // Una sostituzione può occupare un'altra aula; quella di partenza resta occupata per prudenza
+  (orario.sostituzioni || []).forEach(s => { if (s.data === iso && s.aula) occupa(s.aula, s); });
+
+  const libere = orario.aule_proponibili
+    .filter(x => !(impegni[x.nome] || []).some(l => l.da < a && l.a > da))
+    .map(x => ({...x, fino: (impegni[x.nome] || []).map(l => l.da).filter(t => t >= a).sort()[0] || null}))
+    .sort((x, y) => x.nome.localeCompare(y.nome, 'it', {numeric: true}));
+  return {libere, incerte};
+}
+
+function renderAule() {
+  const box    = document.getElementById('entity-list');
+  const giorni = giorniConLezioni();
+  if (!giorni.length) {
+    box.innerHTML = '<div class="empty-msg">Nessuna lezione in programma nei prossimi giorni.</div>';
+    return;
+  }
+
+  const oggi  = isoOggi();
+  const adesso = new Date().toTimeString().slice(0, 5);
+  let data, fascia;
+  if (auleScelta && giorni.includes(auleScelta.data)) {
+    data   = auleScelta.data;
+    fascia = auleScelta.fascia;
+  } else {
+    // Ora in corso o prossima di oggi; a lezioni finite, il prossimo giorno
+    data   = giorni.find(g => g !== oggi || fasceDelGiorno(g).some(f => f.split('-')[1] > adesso)) || giorni[0];
+    fascia = fasceDelGiorno(data).find(f => data !== oggi || f.split('-')[1] > adesso);
+  }
+  const fasce = fasceDelGiorno(data);
+  if (!fasce.includes(fascia)) fascia = fasce[0];
+
+  const {libere, incerte} = auleLibere(data, fascia);
+  const etichettaFascia = f => {
+    const [da, a] = f.split('-');
+    return da + '–' + a + (data === oggi && da <= adesso && adesso < a ? ' · adesso' : '');
+  };
+  const opzioni = (valori, scelto, testo) => valori.map(v =>
+    '<option value="' + esc(v) + '"' + (v === scelto ? ' selected' : '') + '>' + esc(testo(v)) + '</option>').join('');
+
+  box.innerHTML =
+    '<div class="aule-filtri">' +
+      '<label>Giorno<select id="aule-data" onchange="scegliAule()">' +
+        opzioni(giorni, data, g => g === oggi ? 'Oggi' : fmtDataIt(g)) + '</select></label>' +
+      '<label>Ora<select id="aule-fascia" onchange="scegliAule()">' +
+        opzioni(fasce, fascia, etichettaFascia) + '</select></label>' +
+    '</div>' +
+    (incerte ? '<div class="aule-nota avviso">In quest\'ora ' +
+      (incerte === 1 ? 'una lezione non ha' : incerte + ' lezioni non hanno') +
+      ' l\'aula indicata nell\'orario: una delle aule qui sotto potrebbe essere occupata.</div>' : '') +
+    (libere.length ? libere.map(x => {
+      const info = [x.piano, x.descrizione].filter(Boolean).join(' · ');
+      return '<div class="entity-item aula-item"><span class="entity-name">' + esc(x.nome) +
+        (info ? '<small>' + esc(info) + '</small>' : '') + '</span>' +
+        '<span class="aula-fino">' + (x.fino ? 'fino alle ' + esc(x.fino) : 'fino a fine lezioni') + '</span></div>';
+    }).join('') : '<div class="empty-msg">Nessuna aula libera in quest\'ora.</div>') +
+    '<div class="aule-nota">Le aule risultano libere in base all\'orario: questa pagina non le prenota.</div>';
+}
+
+function scegliAule() {
+  auleScelta = {data: document.getElementById('aule-data').value, fascia: document.getElementById('aule-fascia').value};
+  renderAule();
+}
+
+// Pagina riaperta dal telefono dopo un po': ricarica i dati e l'ora corrente
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden && currentTab === 'aule') loadData();
+});
 
 /* ── Utility ───────────────────────────────────────────────────────────── */
 function groupByDay(slots) {
