@@ -1,5 +1,5 @@
 {
-    "aggiornato": "2026-12-04T11:56:17",
+    "aggiornato": "2026-12-04T14:18:52",
     "anno_formativo": "2026\/2027",
     "orari": [
         {
@@ -17780,7 +17780,9 @@
             "descrizione": ""
         }
     ],
-    "festivita": [],
+    "festivita": [
+        "2026-12-07"
+    ],
     "dal": "01\/12\/2026",
     "fasce": [
         "08:00-09:00",
