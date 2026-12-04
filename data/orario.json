@@ -1,5 +1,5 @@
 {
-    "aggiornato": "2026-12-01T08:13:17",
+    "aggiornato": "2026-12-04T11:39:11",
     "anno_formativo": "2026\/2027",
     "orari": [
         {
@@ -13509,140 +13509,65 @@
             ]
         }
     ],
-    "sostituzioni": [
+    "sostituzioni": [],
+    "aule_proponibili": [
         {
-            "data": "2026-12-01",
-            "giorno": "MAR",
-            "corso": "OP.ABBIGLIAMENTO-OP. BEN. EST IeFP-2",
-            "da": "08:00",
-            "a": "09:00",
-            "materia": "LAB.MANUFATT.TESSILE 2",
-            "aula": null,
-            "docente_assente": "PINELLO FLAVIA",
-            "docente_sostituto": "GRECO EGLE"
+            "nome": "P1",
+            "piano": "Primo piano",
+            "descrizione": ""
         },
         {
-            "data": "2026-12-01",
-            "giorno": "MAR",
-            "corso": "OP. BEN. EST-OP. RISTORAZIONE IeFP-1",
-            "da": "08:00",
-            "a": "09:00",
-            "materia": "Religione - Attività alternative",
-            "aula": null,
-            "docente_assente": "SILIATO ROSSELLA VALERIA",
-            "docente_sostituto": "GANCI DIEGO"
+            "nome": "P10",
+            "piano": "Primo piano",
+            "descrizione": ""
         },
         {
-            "data": "2026-12-01",
-            "giorno": "MAR",
-            "corso": "OP. BEN. ACC - OP. EL IeFP-1",
-            "da": "08:00",
-            "a": "09:00",
-            "materia": "ITALIANO",
-            "aula": null,
-            "docente_assente": "CILLUFFO RICCARDO",
-            "docente_sostituto": "ABBAGNATO IRENE"
+            "nome": "P2",
+            "piano": "Primo piano",
+            "descrizione": ""
         },
         {
-            "data": "2026-12-01",
-            "giorno": "MAR",
-            "corso": "OP.ABBIGLIAMENTO-OP. BEN. EST IeFP-2",
-            "da": "09:00",
-            "a": "10:00",
-            "materia": "LAB.MANUFATT.TESSILE 2",
-            "aula": null,
-            "docente_assente": "PINELLO FLAVIA",
-            "docente_sostituto": "GRECO EGLE"
+            "nome": "P23",
+            "piano": "Primo piano",
+            "descrizione": ""
         },
         {
-            "data": "2026-12-01",
-            "giorno": "MAR",
-            "corso": "OP.ABBIGLIAMENTO-OP. BEN. ACC IeFP-1",
-            "da": "09:00",
-            "a": "10:00",
-            "materia": "ITALIANO",
-            "aula": null,
-            "docente_assente": "CILLUFFO RICCARDO",
-            "docente_sostituto": "BASILE CATERINA"
+            "nome": "P24",
+            "piano": "Primo piano",
+            "descrizione": ""
         },
         {
-            "data": "2026-12-01",
-            "giorno": "MAR",
-            "corso": "OP. BEN. ACC - OP. EL IeFP-1",
-            "da": "09:00",
-            "a": "10:00",
-            "materia": "Religione - Attività alternative",
-            "aula": null,
-            "docente_assente": "SILIATO ROSSELLA VALERIA",
-            "docente_sostituto": "ABBAGNATO IRENE"
+            "nome": "P25",
+            "piano": "Primo piano",
+            "descrizione": ""
         },
         {
-            "data": "2026-12-01",
-            "giorno": "MAR",
-            "corso": "OP. RIST.-OP.ELETTRICO IeFP-2",
-            "da": "10:00",
-            "a": "11:00",
-            "materia": "Religione - Attività alternative",
-            "aula": null,
-            "docente_assente": "SILIATO ROSSELLA VALERIA",
-            "docente_sostituto": "VULLO ENZA"
+            "nome": "P26",
+            "piano": "Primo piano",
+            "descrizione": ""
         },
         {
-            "data": "2026-12-01",
-            "giorno": "MAR",
-            "corso": "OP.ABBIGLIAMENTO-OP. BEN. EST IeFP-2",
-            "da": "10:00",
-            "a": "11:00",
-            "materia": "LAB.MANUFATT.TESSILE 2",
-            "aula": null,
-            "docente_assente": "PINELLO FLAVIA",
-            "docente_sostituto": "FICANO AURELIO"
+            "nome": "P28",
+            "piano": "Primo piano",
+            "descrizione": ""
         },
         {
-            "data": "2026-12-01",
-            "giorno": "MAR",
-            "corso": "OP.ABBIGLIAMENTO-OP. BEN. EST IeFP-2",
-            "da": "11:00",
-            "a": "12:00",
-            "materia": "Religione - Attività alternative",
-            "aula": null,
-            "docente_assente": "SILIATO ROSSELLA VALERIA",
-            "docente_sostituto": "VULLO ENZA"
+            "nome": "P8",
+            "piano": "Primo piano",
+            "descrizione": ""
         },
         {
-            "data": "2026-12-01",
-            "giorno": "MAR",
-            "corso": "OP.ABBIGLIAMENTO-OP. BEN. ACC IeFP-1",
-            "da": "11:00",
-            "a": "12:00",
-            "materia": "LAB.MANUFATT.TESSILE 2",
-            "aula": null,
-            "docente_assente": "PINELLO FLAVIA",
-            "docente_sostituto": "BASILE CATERINA"
+            "nome": "P8bis",
+            "piano": "Primo piano",
+            "descrizione": ""
         },
         {
-            "data": "2026-12-01",
-            "giorno": "MAR",
-            "corso": "OP.ABBIGLIAMENTO-OP. BEN. ACC IeFP-1",
-            "da": "12:00",
-            "a": "13:00",
-            "materia": "LAB.MANUFATT.TESSILE 2",
-            "aula": null,
-            "docente_assente": "PINELLO FLAVIA",
-            "docente_sostituto": "MORGANTE ANGELAMARIA"
-        },
-        {
-            "data": "2026-12-01",
-            "giorno": "MAR",
-            "corso": "OP.ABBIGLIAMENTO-OP. BEN. ACC IeFP-1",
-            "da": "13:00",
-            "a": "14:00",
-            "materia": "LAB.MANUFATT.TESSILE 2",
-            "aula": null,
-            "docente_assente": "PINELLO FLAVIA",
-            "docente_sostituto": "MORGANTE ANGELAMARIA"
+            "nome": "P9",
+            "piano": "Primo piano",
+            "descrizione": ""
         }
     ],
+    "festivita": [],
     "dal": "01\/12\/2026",
     "fasce": [
         "08:00-09:00",
