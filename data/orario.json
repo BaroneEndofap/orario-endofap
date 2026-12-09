@@ -1,5 +1,5 @@
 {
-    "aggiornato": "2026-12-09T08:11:56",
+    "aggiornato": "2026-12-09T08:16:13",
     "anno_formativo": "2026\/2027",
     "orari": [
         {
@@ -11003,7 +11003,7 @@
             "materia": "LAB. ESTETICA(RIC. UNGHIA)",
             "aula": "P8",
             "docente_assente": "CARAVELLO SIMONA",
-            "docente_sostituto": "BASILE CATERINA"
+            "docente_sostituto": "GANCI DIEGO"
         },
         {
             "data": "2026-12-09",
@@ -11026,6 +11026,17 @@
             "aula": "P8bis",
             "docente_assente": "TARANTINO MARCO",
             "docente_sostituto": "DADDELLI ANGELO SALVATORE"
+        },
+        {
+            "data": "2026-12-09",
+            "giorno": "MER",
+            "corso": "OP. MECCANICO IeFP-2",
+            "da": "11:00",
+            "a": "12:00",
+            "materia": "Orientamento",
+            "aula": null,
+            "docente_assente": "BASILE CATERINA",
+            "docente_sostituto": "LERDA RAMIRO EZEQUIEL"
         },
         {
             "data": "2026-12-09",
@@ -11058,7 +11069,7 @@
             "materia": "LABORATORIO ESTETICO(2)",
             "aula": "P28",
             "docente_assente": "CARAVELLO SIMONA",
-            "docente_sostituto": "BASILE CATERINA"
+            "docente_sostituto": "FICANO AURELIO"
         },
         {
             "data": "2026-12-09",
@@ -11069,7 +11080,7 @@
             "materia": "LAB.ACCONCIATURA(TAGLIO UOMO, BARBA)",
             "aula": "P8bis",
             "docente_assente": "TARANTINO MARCO",
-            "docente_sostituto": "BASILE CATERINA"
+            "docente_sostituto": "SILIATO ROSSELLA VALERIA"
         },
         {
             "data": "2026-12-09",
