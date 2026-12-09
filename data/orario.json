@@ -1,5 +1,5 @@
 {
-    "aggiornato": "2026-12-09T08:09:44",
+    "aggiornato": "2026-12-09T08:11:56",
     "anno_formativo": "2026\/2027",
     "orari": [
         {
@@ -10990,7 +10990,7 @@
             "da": "08:00",
             "a": "09:00",
             "materia": "LAB. ESTETICA(RIC. UNGHIA)",
-            "aula": null,
+            "aula": "P8",
             "docente_assente": "CARAVELLO SIMONA",
             "docente_sostituto": "GANCI DIEGO"
         },
@@ -11001,7 +11001,7 @@
             "da": "09:00",
             "a": "10:00",
             "materia": "LAB. ESTETICA(RIC. UNGHIA)",
-            "aula": null,
+            "aula": "P8",
             "docente_assente": "CARAVELLO SIMONA",
             "docente_sostituto": "BASILE CATERINA"
         },
@@ -11012,7 +11012,7 @@
             "da": "10:00",
             "a": "11:00",
             "materia": "LAB. ESTETICA(RIC. UNGHIA)",
-            "aula": null,
+            "aula": "P8",
             "docente_assente": "CARAVELLO SIMONA",
             "docente_sostituto": "DADDELLI ANGELO SALVATORE"
         },
@@ -11023,7 +11023,7 @@
             "da": "11:00",
             "a": "12:00",
             "materia": "LAB.ACCONCIATURA(TAGLIO UOMO, BARBA)",
-            "aula": null,
+            "aula": "P8bis",
             "docente_assente": "TARANTINO MARCO",
             "docente_sostituto": "DADDELLI ANGELO SALVATORE"
         },
@@ -11034,7 +11034,7 @@
             "da": "11:00",
             "a": "12:00",
             "materia": "LABORATORIO ESTETICO(2)",
-            "aula": null,
+            "aula": "P28",
             "docente_assente": "CARAVELLO SIMONA",
             "docente_sostituto": "FICANO AURELIO"
         },
@@ -11045,7 +11045,7 @@
             "da": "12:00",
             "a": "13:00",
             "materia": "LAB.ACCONCIATURA(TAGLIO UOMO, BARBA)",
-            "aula": null,
+            "aula": "P8bis",
             "docente_assente": "TARANTINO MARCO",
             "docente_sostituto": "DADDELLI ANGELO SALVATORE"
         },
@@ -11056,7 +11056,7 @@
             "da": "12:00",
             "a": "13:00",
             "materia": "LABORATORIO ESTETICO(2)",
-            "aula": null,
+            "aula": "P28",
             "docente_assente": "CARAVELLO SIMONA",
             "docente_sostituto": "BASILE CATERINA"
         },
@@ -11067,7 +11067,7 @@
             "da": "13:00",
             "a": "14:00",
             "materia": "LAB.ACCONCIATURA(TAGLIO UOMO, BARBA)",
-            "aula": null,
+            "aula": "P8bis",
             "docente_assente": "TARANTINO MARCO",
             "docente_sostituto": "BASILE CATERINA"
         },
@@ -11078,7 +11078,7 @@
             "da": "13:00",
             "a": "14:00",
             "materia": "LABORATORIO ESTETICO(2)",
-            "aula": null,
+            "aula": "P28",
             "docente_assente": "CARAVELLO SIMONA",
             "docente_sostituto": "GERACI FABRIZIO"
         }
