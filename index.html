@@ -504,7 +504,7 @@ async function loadData() {
     const fmtTime = dt.toLocaleTimeString('it-IT', {hour:'2-digit', minute:'2-digit'});
 
     document.getElementById('hdr-meta').textContent =
-      'A.F. ' + orario.anno_formativo + '  ·  Dal ' + orario.dal;
+      'A.F. ' + orario.anno_formativo + '  ·  Dal ' + dalInVigore();
 
     document.getElementById('footer-ts').textContent = fmtDate + ' alle ' + fmtTime;
     document.getElementById('update-footer').style.display = 'block';
@@ -520,6 +520,24 @@ async function loadData() {
       'Impossibile caricare i dati.<br><small>' + esc(e.message) + '</small></div>';
     document.getElementById('hdr-meta').textContent = '';
   }
+}
+
+/* ── Orario in vigore oggi ─────────────────────────────────────────────── */
+/* Il JSON contiene tutti gli orari attivi e futuri: vale l'ultimo che copre la data di oggi
+   (come nel totem). I campi al livello radice sono calcolati al momento della pubblicazione e
+   restano indietro quando un orario pubblicato in anticipo entra in vigore: si usano solo se
+   il JSON non ha l'elenco degli orari. */
+function orarioInVigore() {
+  const iso = isoOggi();
+  let valido = null;
+  (orario.orari || []).forEach(o => { if (o.dal <= iso && (!o.al || o.al >= iso)) valido = o; });
+  return valido || orario;
+}
+function dalInVigore() {
+  const o = orarioInVigore();
+  if (o === orario) return orario.dal || '';
+  const p = o.dal.split('-');
+  return p[2] + '/' + p[1] + '/' + p[0];
 }
 
 /* ── Sostituzioni docenti (valide da oggi in avanti) ───────────────────── */
@@ -598,7 +616,7 @@ function renderList() {
   if (!orario) return;
   if (currentTab === 'aule') return renderAule();
   const q      = document.getElementById('search-input').value.toLowerCase().trim();
-  const data   = orario[currentTab];
+  const data   = orarioInVigore()[currentTab] || [];
   const items  = q ? data.filter(e => e.nome.toLowerCase().includes(q)) : data;
 
   if (!items.length) {
@@ -627,11 +645,11 @@ function filterList() { renderList(); }
 /* ── Dettaglio ─────────────────────────────────────────────────────────── */
 function showDetail(nome) {
   if (!orario) return;
-  const entity = orario[currentTab].find(e => e.nome === nome);
+  const entity = (orarioInVigore()[currentTab] || []).find(e => e.nome === nome);
   if (!entity) return;
 
   document.getElementById('detail-name').textContent = nome;
-  document.getElementById('detail-dal').textContent  = 'Dal ' + orario.dal;
+  document.getElementById('detail-dal').textContent  = 'Dal ' + dalInVigore();
   document.getElementById('detail-grid').innerHTML   = sostPerEntita(nome) +
     (currentTab === 'docenti' ? buildDocenteGrid(entity) : buildCorsoGrid(entity));
 
