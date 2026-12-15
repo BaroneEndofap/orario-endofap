@@ -1,5 +1,5 @@
 {
-    "aggiornato": "2026-12-14T08:13:03",
+    "aggiornato": "2026-12-15T08:09:34",
     "anno_formativo": "2026\/2027",
     "orari": [
         {
@@ -13554,81 +13554,92 @@
     ],
     "sostituzioni": [
         {
-            "data": "2026-12-14",
-            "giorno": "LUN",
-            "corso": "OP. RIST.-OP.ELETTRICO IeFP-2",
+            "data": "2026-12-15",
+            "giorno": "MAR",
+            "corso": "OP. BEN. EST-OP. RISTORAZIONE IeFP-1",
             "da": "08:00",
             "a": "09:00",
-            "materia": "ITALIANO",
+            "materia": "Religione - Attività alternative",
             "aula": null,
-            "docente_assente": "ZITO SABRINA",
-            "docente_sostituto": "URSUMANDO ROBERTO"
+            "docente_assente": "SILIATO ROSSELLA VALERIA",
+            "docente_sostituto": "GANCI DIEGO"
         },
         {
-            "data": "2026-12-14",
-            "giorno": "LUN",
-            "corso": "OP. RIP. VEIC A MOTORE IeFP-2",
+            "data": "2026-12-15",
+            "giorno": "MAR",
+            "corso": "OP. BEN. ACC - OP. EL IeFP-1",
             "da": "09:00",
             "a": "10:00",
-            "materia": "Multimedialita\/Comunicazione",
+            "materia": "Religione - Attività alternative",
             "aula": null,
-            "docente_assente": "ZITO SABRINA",
-            "docente_sostituto": "URSUMANDO ROBERTO"
+            "docente_assente": "SILIATO ROSSELLA VALERIA",
+            "docente_sostituto": "ABBAGNATO IRENE"
         },
         {
-            "data": "2026-12-14",
-            "giorno": "LUN",
-            "corso": "OP. RIST.-OP.ELETTRICO IeFP-2",
+            "data": "2026-12-15",
+            "giorno": "MAR",
+            "corso": "OP.ABBIGLIAMENTO-OP. BEN. ACC IeFP-1",
             "da": "10:00",
             "a": "11:00",
-            "materia": "Multimedialita\/Comunicazione",
+            "materia": "Geografia Economica",
             "aula": null,
-            "docente_assente": "ZITO SABRINA",
-            "docente_sostituto": "ZAMA VINCENZA"
+            "docente_assente": "BASILE CATERINA",
+            "docente_sostituto": "DI SALVO SIMONETTA"
         },
         {
-            "data": "2026-12-14",
-            "giorno": "LUN",
-            "corso": "OP. RIP. VEIC A MOTORE IeFP-2",
+            "data": "2026-12-15",
+            "giorno": "MAR",
+            "corso": "OP. BEN. ACC - OP. EL IeFP-1",
+            "da": "10:00",
+            "a": "11:00",
+            "materia": "Religione - Attività alternative",
+            "aula": null,
+            "docente_assente": "SILIATO ROSSELLA VALERIA",
+            "docente_sostituto": "ABBAGNATO IRENE"
+        },
+        {
+            "data": "2026-12-15",
+            "giorno": "MAR",
+            "corso": "OP. BENESSERE ACC IeFP-2",
             "da": "11:00",
             "a": "12:00",
-            "materia": "LAB. MECCATRONICA",
+            "materia": "Religione - Attività alternative",
             "aula": null,
-            "docente_assente": "URSUMANDO ROBERTO",
-            "docente_sostituto": "AMMIRATA GIUSEPPE"
+            "docente_assente": "SILIATO ROSSELLA VALERIA",
+            "docente_sostituto": "GRECO EGLE"
         },
         {
-            "data": "2026-12-14",
-            "giorno": "LUN",
-            "corso": "OP. RIP. VEIC A MOTORE IeFP-2",
+            "data": "2026-12-15",
+            "giorno": "MAR",
+            "corso": "OP. RIST.-OP.ELETTRICO IeFP-2",
+            "da": "11:00",
+            "a": "12:00",
+            "materia": "Orientamento",
+            "aula": null,
+            "docente_assente": "BASILE CATERINA",
+            "docente_sostituto": "IENNA FRANCESCO"
+        },
+        {
+            "data": "2026-12-15",
+            "giorno": "MAR",
+            "corso": "OP. BENESSERE EST IeFP-1",
             "da": "12:00",
             "a": "13:00",
-            "materia": "LAB. MECCATRONICA",
+            "materia": "STORIA",
             "aula": null,
-            "docente_assente": "URSUMANDO ROBERTO",
-            "docente_sostituto": "PIPITONE ANTONINO"
+            "docente_assente": "BASILE CATERINA",
+            "docente_sostituto": "CILLUFFO RICCARDO"
         },
         {
-            "data": "2026-12-14",
-            "giorno": "LUN",
-            "corso": "OP.ABBIGLIAMENTO-OP. BEN. EST IeFP-2",
-            "da": "12:00",
-            "a": "13:00",
-            "materia": "ITALIANO",
-            "aula": null,
-            "docente_assente": "ZITO SABRINA",
-            "docente_sostituto": "GERACI FABRIZIO"
-        },
-        {
-            "data": "2026-12-14",
-            "giorno": "LUN",
+            "data": "2026-12-15",
+            "giorno": "MAR",
             "corso": "OP. RIP. VEIC A MOTORE IeFP-2",
             "da": "13:00",
             "a": "14:00",
-            "materia": "LAB. MECCATRONICA",
+            "materia": "Cultura d'impresa e Organiz Aziend",
             "aula": null,
-            "docente_assente": "URSUMANDO ROBERTO",
-            "docente_sostituto": "MEGNA ROBERTA"
+            "docente_assente": "BASILE CATERINA",
+            "docente_sostituto": "IENNA FRANCESCO"
         }
     ],
     "aule_proponibili": [
