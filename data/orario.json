@@ -1,5 +1,5 @@
 {
-    "aggiornato": "2026-12-15T08:09:34",
+    "aggiornato": "2026-12-15T09:23:08",
     "anno_formativo": "2026\/2027",
     "orari": [
         {
@@ -13606,7 +13606,7 @@
             "materia": "Religione - Attività alternative",
             "aula": null,
             "docente_assente": "SILIATO ROSSELLA VALERIA",
-            "docente_sostituto": "GRECO EGLE"
+            "docente_sostituto": "GRECO DARIO"
         },
         {
             "data": "2026-12-15",
@@ -13622,6 +13622,17 @@
         {
             "data": "2026-12-15",
             "giorno": "MAR",
+            "corso": "OP. MECCANICO IeFP-2",
+            "da": "12:00",
+            "a": "13:00",
+            "materia": "ITALIANO2",
+            "aula": null,
+            "docente_assente": "GRECO EGLE",
+            "docente_sostituto": "IENNA FRANCESCO"
+        },
+        {
+            "data": "2026-12-15",
+            "giorno": "MAR",
             "corso": "OP. BENESSERE EST IeFP-1",
             "da": "12:00",
             "a": "13:00",
@@ -13629,6 +13640,17 @@
             "aula": null,
             "docente_assente": "BASILE CATERINA",
             "docente_sostituto": "CILLUFFO RICCARDO"
+        },
+        {
+            "data": "2026-12-15",
+            "giorno": "MAR",
+            "corso": "OP. MECCANICO IeFP-2",
+            "da": "13:00",
+            "a": "14:00",
+            "materia": "ITALIANO2",
+            "aula": null,
+            "docente_assente": "GRECO EGLE",
+            "docente_sostituto": "GRECO DARIO"
         },
         {
             "data": "2026-12-15",
