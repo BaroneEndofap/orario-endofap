@@ -1,5 +1,5 @@
 {
-    "aggiornato": "2026-12-16T07:50:43",
+    "aggiornato": "2026-12-17T07:48:22",
     "anno_formativo": "2026\/2027",
     "orari": [
         {
@@ -13554,37 +13554,81 @@
     ],
     "sostituzioni": [
         {
-            "data": "2026-12-16",
-            "giorno": "MER",
-            "corso": "OP. MECCANICO IeFP-1",
+            "data": "2026-12-17",
+            "giorno": "GIO",
+            "corso": "OP. BENESSERE ACC IeFP-2",
+            "da": "08:00",
+            "a": "09:00",
+            "materia": "INGLESE",
+            "aula": null,
+            "docente_assente": "DI SALVO SIMONETTA",
+            "docente_sostituto": "GRECO EGLE"
+        },
+        {
+            "data": "2026-12-17",
+            "giorno": "GIO",
+            "corso": "OP. RIP. VEIC A MOTORE IeFP-1",
+            "da": "08:00",
+            "a": "09:00",
+            "materia": "Informatica e competenze digitali",
+            "aula": null,
+            "docente_assente": "AMMIRATA GIUSEPPE",
+            "docente_sostituto": "IENNA FRANCESCO"
+        },
+        {
+            "data": "2026-12-17",
+            "giorno": "GIO",
+            "corso": "OP.ABBIGLIAMENTO-OP. BEN. ACC IeFP-1",
             "da": "09:00",
             "a": "10:00",
-            "materia": "ECONOMIA",
+            "materia": "INGLESE",
             "aula": null,
-            "docente_assente": "VULLO ENZA",
-            "docente_sostituto": "TARANTINO MARCO"
+            "docente_assente": "DI SALVO SIMONETTA",
+            "docente_sostituto": "BASILE CATERINA"
         },
         {
-            "data": "2026-12-16",
-            "giorno": "MER",
-            "corso": "OP. BEN. ACC - OP. EL IeFP-1",
+            "data": "2026-12-17",
+            "giorno": "GIO",
+            "corso": "OP. BEN. EST-OP. RISTORAZIONE IeFP-1",
+            "da": "09:00",
+            "a": "10:00",
+            "materia": "Utilizzo e manut strum e attrez",
+            "aula": null,
+            "docente_assente": "AMMIRATA GIUSEPPE",
+            "docente_sostituto": "DADDELLI ANGELO SALVATORE"
+        },
+        {
+            "data": "2026-12-17",
+            "giorno": "GIO",
+            "corso": "OP. MECCANICO IeFP-2",
             "da": "10:00",
             "a": "11:00",
-            "materia": "Cultura d'impresa e Organiz Aziend",
+            "materia": "Informatica e competenze digitali",
             "aula": null,
-            "docente_assente": "VULLO ENZA",
-            "docente_sostituto": "TARANTINO MARCO"
+            "docente_assente": "AMMIRATA GIUSEPPE",
+            "docente_sostituto": "LO GALBO ANGELO"
         },
         {
-            "data": "2026-12-16",
-            "giorno": "MER",
-            "corso": "OP. BEN. EST-OP. RISTORAZIONE IeFP-1",
-            "da": "11:00",
-            "a": "12:00",
-            "materia": "ECONOMIA",
+            "data": "2026-12-17",
+            "giorno": "GIO",
+            "corso": "OP.ABBIGLIAMENTO-OP. BEN. EST IeFP-2",
+            "da": "12:00",
+            "a": "13:00",
+            "materia": "Informatica e competenze digitali",
             "aula": null,
-            "docente_assente": "VULLO ENZA",
-            "docente_sostituto": "FICANO AURELIO"
+            "docente_assente": "AMMIRATA GIUSEPPE",
+            "docente_sostituto": "ZITO SABRINA"
+        },
+        {
+            "data": "2026-12-17",
+            "giorno": "GIO",
+            "corso": "OP. BENESSERE ACC IeFP-2",
+            "da": "13:00",
+            "a": "14:00",
+            "materia": "Informatica e competenze digitali",
+            "aula": null,
+            "docente_assente": "AMMIRATA GIUSEPPE",
+            "docente_sostituto": "ZAMA VINCENZA"
         }
     ],
     "aule_proponibili": [
