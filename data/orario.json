@@ -1,5 +1,5 @@
 {
-    "aggiornato": "2026-12-17T12:08:34",
+    "aggiornato": "2026-12-18T08:19:56",
     "anno_formativo": "2026\/2027",
     "orari": [
         {
@@ -13554,103 +13554,136 @@
     ],
     "sostituzioni": [
         {
-            "data": "2026-12-17",
-            "giorno": "GIO",
-            "corso": "OP. BENESSERE ACC IeFP-2",
-            "da": "08:00",
-            "a": "09:00",
-            "materia": "INGLESE",
-            "aula": null,
-            "docente_assente": "DI SALVO SIMONETTA",
-            "docente_sostituto": "GRECO EGLE"
-        },
-        {
-            "data": "2026-12-17",
-            "giorno": "GIO",
+            "data": "2026-12-18",
+            "giorno": "VEN",
             "corso": "OP. RIP. VEIC A MOTORE IeFP-1",
             "da": "08:00",
             "a": "09:00",
-            "materia": "Informatica e competenze digitali",
-            "aula": null,
-            "docente_assente": "AMMIRATA GIUSEPPE",
-            "docente_sostituto": "IENNA FRANCESCO"
+            "materia": "LAB. RIP. MOTO(SCOOTER, CICLOMOTORI, MOTOCICLI)",
+            "aula": "P23",
+            "docente_assente": "CANNATELLA ANGELO",
+            "docente_sostituto": "GRECO EGLE"
         },
         {
-            "data": "2026-12-17",
-            "giorno": "GIO",
-            "corso": "OP.ABBIGLIAMENTO-OP. BEN. ACC IeFP-1",
+            "data": "2026-12-18",
+            "giorno": "VEN",
+            "corso": "OP. RIP. VEIC A MOTORE IeFP-1",
             "da": "09:00",
             "a": "10:00",
-            "materia": "INGLESE",
-            "aula": null,
-            "docente_assente": "DI SALVO SIMONETTA",
-            "docente_sostituto": "BASILE CATERINA"
+            "materia": "LAB. RIP. MOTO(SCOOTER, CICLOMOTORI, MOTOCICLI)",
+            "aula": "P23",
+            "docente_assente": "CANNATELLA ANGELO",
+            "docente_sostituto": "PIPITONE ANTONINO"
         },
         {
-            "data": "2026-12-17",
-            "giorno": "GIO",
-            "corso": "OP. BEN. EST-OP. RISTORAZIONE IeFP-1",
-            "da": "09:00",
-            "a": "10:00",
-            "materia": "Utilizzo e manut strum e attrez",
-            "aula": null,
-            "docente_assente": "AMMIRATA GIUSEPPE",
-            "docente_sostituto": "DADDELLI ANGELO SALVATORE"
-        },
-        {
-            "data": "2026-12-17",
-            "giorno": "GIO",
-            "corso": "OP. MECCANICO IeFP-2",
+            "data": "2026-12-18",
+            "giorno": "VEN",
+            "corso": "OP. RIP. VEIC A MOTORE IeFP-1",
             "da": "10:00",
             "a": "11:00",
-            "materia": "Informatica e competenze digitali",
-            "aula": null,
-            "docente_assente": "AMMIRATA GIUSEPPE",
-            "docente_sostituto": "LO GALBO ANGELO"
+            "materia": "LAB. RIP. MOTO(SCOOTER, CICLOMOTORI, MOTOCICLI)",
+            "aula": "P23",
+            "docente_assente": "CANNATELLA ANGELO",
+            "docente_sostituto": "MEGNA ROBERTA"
         },
         {
-            "data": "2026-12-17",
-            "giorno": "GIO",
+            "data": "2026-12-18",
+            "giorno": "VEN",
             "corso": "OP. RIP. VEIC A MOTORE IeFP-2",
-            "da": "12:00",
-            "a": "13:00",
+            "da": "11:00",
+            "a": "12:00",
             "materia": "LAB. RIP. MOTO(SCOOTER, CICLOMOTORI, MOTOCICLI)",
-            "aula": null,
+            "aula": "P1",
             "docente_assente": "CANNATELLA ANGELO",
             "docente_sostituto": "LO GALBO ANGELO"
         },
         {
-            "data": "2026-12-17",
-            "giorno": "GIO",
+            "data": "2026-12-18",
+            "giorno": "VEN",
+            "corso": "OP. BEN. EST-OP. RISTORAZIONE IeFP-1",
+            "da": "11:00",
+            "a": "12:00",
+            "materia": "INGLESE",
+            "aula": "P24",
+            "docente_assente": "DI SALVO SIMONETTA",
+            "docente_sostituto": "ABBAGNATO IRENE"
+        },
+        {
+            "data": "2026-12-18",
+            "giorno": "VEN",
+            "corso": "OP. BENESSERE EST IeFP-1",
+            "da": "11:00",
+            "a": "12:00",
+            "materia": "LABORATORIO ESTETICO",
+            "aula": "P25",
+            "docente_assente": "MORGANTE ANGELAMARIA",
+            "docente_sostituto": "CARAVELLO SIMONA"
+        },
+        {
+            "data": "2026-12-18",
+            "giorno": "VEN",
+            "corso": "OP. RIP. VEIC A MOTORE IeFP-2",
+            "da": "12:00",
+            "a": "13:00",
+            "materia": "LAB. RIP. MOTO(SCOOTER, CICLOMOTORI, MOTOCICLI)",
+            "aula": "P1",
+            "docente_assente": "CANNATELLA ANGELO",
+            "docente_sostituto": "CILLUFFO RICCARDO"
+        },
+        {
+            "data": "2026-12-18",
+            "giorno": "VEN",
+            "corso": "OP. RIST.-OP.ELETTRICO IeFP-2",
+            "da": "12:00",
+            "a": "13:00",
+            "materia": "Religione - Attività alternative",
+            "aula": "P10",
+            "docente_assente": "SILIATO ROSSELLA VALERIA",
+            "docente_sostituto": "LO GALBO ANGELO"
+        },
+        {
+            "data": "2026-12-18",
+            "giorno": "VEN",
+            "corso": "OP. BENESSERE EST IeFP-1",
+            "da": "12:00",
+            "a": "13:00",
+            "materia": "LABORATORIO ESTETICO",
+            "aula": "P25",
+            "docente_assente": "MORGANTE ANGELAMARIA",
+            "docente_sostituto": "CARAVELLO SIMONA"
+        },
+        {
+            "data": "2026-12-18",
+            "giorno": "VEN",
+            "corso": "OP. RIP. VEIC A MOTORE IeFP-2",
+            "da": "13:00",
+            "a": "14:00",
+            "materia": "LAB. RIP. MOTO(SCOOTER, CICLOMOTORI, MOTOCICLI)",
+            "aula": "P1",
+            "docente_assente": "CANNATELLA ANGELO",
+            "docente_sostituto": "GRECO EGLE"
+        },
+        {
+            "data": "2026-12-18",
+            "giorno": "VEN",
             "corso": "OP.ABBIGLIAMENTO-OP. BEN. EST IeFP-2",
-            "da": "12:00",
-            "a": "13:00",
-            "materia": "Informatica e competenze digitali",
-            "aula": null,
-            "docente_assente": "AMMIRATA GIUSEPPE",
-            "docente_sostituto": "DI SALVO SIMONETTA"
-        },
-        {
-            "data": "2026-12-17",
-            "giorno": "GIO",
-            "corso": "OP. BENESSERE ACC IeFP-2",
             "da": "13:00",
             "a": "14:00",
-            "materia": "Informatica e competenze digitali",
-            "aula": null,
-            "docente_assente": "AMMIRATA GIUSEPPE",
-            "docente_sostituto": "GERACI FABRIZIO"
+            "materia": "Religione - Attività alternative",
+            "aula": "P28",
+            "docente_assente": "SILIATO ROSSELLA VALERIA",
+            "docente_sostituto": "ZAMA VINCENZA"
         },
         {
-            "data": "2026-12-17",
-            "giorno": "GIO",
-            "corso": "OP. RIP. VEIC A MOTORE IeFP-2",
+            "data": "2026-12-18",
+            "giorno": "VEN",
+            "corso": "OP. BENESSERE EST IeFP-1",
             "da": "13:00",
             "a": "14:00",
-            "materia": "LAB. RIP. MOTO(SCOOTER, CICLOMOTORI, MOTOCICLI)",
-            "aula": null,
-            "docente_assente": "CANNATELLA ANGELO",
-            "docente_sostituto": "LO GALBO ANGELO"
+            "materia": "LABORATORIO ESTETICO",
+            "aula": "P25",
+            "docente_assente": "MORGANTE ANGELAMARIA",
+            "docente_sostituto": "ABBAGNATO IRENE"
         }
     ],
     "aule_proponibili": [
