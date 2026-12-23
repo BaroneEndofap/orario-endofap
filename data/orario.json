@@ -1,5 +1,5 @@
 {
-    "aggiornato": "2026-12-23T10:53:43",
+    "aggiornato": "2026-12-23T10:58:58",
     "anno_formativo": "2026\/2027",
     "orari": [
         {
@@ -11860,7 +11860,7 @@
                             "a": "10:00",
                             "corso": "OP. ELETTRICO IeFP-3",
                             "materia": "Orientamento, bilancio delle competenze e spend. p",
-                            "aula": null
+                            "aula": "P1"
                         },
                         {
                             "giorno": "GIO",
@@ -11876,7 +11876,7 @@
                             "a": "13:00",
                             "corso": "OP. RIP. VEIC A MOTORE IeFP-3",
                             "materia": "Orientamento, bilancio delle competenze e spend. p",
-                            "aula": null
+                            "aula": "P23"
                         },
                         {
                             "giorno": "GIO",
@@ -11884,7 +11884,7 @@
                             "a": "14:00",
                             "corso": "OP. ELETTRICO IeFP-3",
                             "materia": "PARI OPPORTUNITA'",
-                            "aula": null
+                            "aula": "P1"
                         }
                     ]
                 },
@@ -11897,7 +11897,7 @@
                             "a": "09:00",
                             "corso": "OP. BENESSERE ACC IeFP-3",
                             "materia": "TECNOLOGIA",
-                            "aula": null
+                            "aula": "P8"
                         },
                         {
                             "giorno": "VEN",
@@ -11905,7 +11905,7 @@
                             "a": "10:00",
                             "corso": "OP. BENESSERE ACC IeFP-3",
                             "materia": "TECNOLOGIA",
-                            "aula": null
+                            "aula": "P8"
                         },
                         {
                             "giorno": "VEN",
@@ -11913,7 +11913,7 @@
                             "a": "11:00",
                             "corso": "OP. MECCANICO IeFP-3",
                             "materia": "Sostenibilita ambientale e transizione ecologica",
-                            "aula": null
+                            "aula": "P2"
                         },
                         {
                             "giorno": "VEN",
@@ -11921,7 +11921,7 @@
                             "a": "12:00",
                             "corso": "OP. RISTORAZIONE IeFP-3",
                             "materia": "TECNOLOGIA ALIMENTARE",
-                            "aula": null
+                            "aula": "P26"
                         },
                         {
                             "giorno": "VEN",
@@ -11929,7 +11929,7 @@
                             "a": "13:00",
                             "corso": "OP. BENESSERE EST IeFP-3",
                             "materia": "TECNOLOGIA",
-                            "aula": null
+                            "aula": "P8bis"
                         },
                         {
                             "giorno": "VEN",
@@ -11937,7 +11937,7 @@
                             "a": "14:00",
                             "corso": "OP. BENESSERE EST IeFP-3",
                             "materia": "TECNOLOGIA",
-                            "aula": null
+                            "aula": "P8bis"
                         }
                     ]
                 },
@@ -12101,7 +12101,7 @@
                             "a": "09:00",
                             "corso": "OP. BENESSERE ACC IeFP-3",
                             "materia": "ITALIANO",
-                            "aula": null
+                            "aula": "P8"
                         },
                         {
                             "giorno": "GIO",
@@ -12109,7 +12109,7 @@
                             "a": "10:00",
                             "corso": "OP. BENESSERE EST IeFP-3",
                             "materia": "ITALIANO",
-                            "aula": null
+                            "aula": "P8bis"
                         },
                         {
                             "giorno": "GIO",
@@ -12133,7 +12133,7 @@
                             "a": "11:00",
                             "corso": "OP. BENESSERE ACC IeFP-3",
                             "materia": "ITALIANO",
-                            "aula": null
+                            "aula": "P8"
                         },
                         {
                             "giorno": "VEN",
@@ -12191,7 +12191,7 @@
                             "a": "12:00",
                             "corso": "OP. MECCANICO IeFP-3",
                             "materia": "TECNOLOGIA MECCANICA",
-                            "aula": null
+                            "aula": "P2"
                         },
                         {
                             "giorno": "GIO",
@@ -12244,7 +12244,7 @@
                             "a": "12:00",
                             "corso": "OP. RIP. VEIC A MOTORE IeFP-3",
                             "materia": "INGLESE",
-                            "aula": null
+                            "aula": "P23"
                         },
                         {
                             "giorno": "VEN",
@@ -12276,7 +12276,7 @@
                             "a": "12:00",
                             "corso": "OP. MECCANICO IeFP-3",
                             "materia": "INGLESE",
-                            "aula": null
+                            "aula": "P2"
                         },
                         {
                             "giorno": "VEN",
@@ -12284,7 +12284,7 @@
                             "a": "13:00",
                             "corso": "OP. BENESSERE ACC IeFP-3",
                             "materia": "INGLESE",
-                            "aula": null
+                            "aula": "P8"
                         }
                     ]
                 },
@@ -12297,7 +12297,7 @@
                             "a": "10:00",
                             "corso": "OP. BENESSERE ACC IeFP-3",
                             "materia": "MATEMATICA",
-                            "aula": null
+                            "aula": "P8"
                         },
                         {
                             "giorno": "GIO",
@@ -12313,7 +12313,7 @@
                             "a": "13:00",
                             "corso": "OP. MECCANICO IeFP-3",
                             "materia": "MATEMATICA",
-                            "aula": null
+                            "aula": "P2"
                         },
                         {
                             "giorno": "GIO",
@@ -12321,7 +12321,7 @@
                             "a": "14:00",
                             "corso": "OP. RIP. VEIC A MOTORE IeFP-3",
                             "materia": "MATEMATICA",
-                            "aula": null
+                            "aula": "P23"
                         },
                         {
                             "giorno": "VEN",
@@ -12329,7 +12329,7 @@
                             "a": "09:00",
                             "corso": "OP. MECCANICO IeFP-3",
                             "materia": "MATEMATICA",
-                            "aula": null
+                            "aula": "P2"
                         },
                         {
                             "giorno": "VEN",
@@ -12337,7 +12337,7 @@
                             "a": "10:00",
                             "corso": "OP. RISTORAZIONE IeFP-3",
                             "materia": "MATEMATICA",
-                            "aula": null
+                            "aula": "P26"
                         },
                         {
                             "giorno": "VEN",
@@ -12345,7 +12345,7 @@
                             "a": "12:00",
                             "corso": "OP. ELETTRICO IeFP-3",
                             "materia": "MATEMATICA",
-                            "aula": null
+                            "aula": "P1"
                         },
                         {
                             "giorno": "VEN",
@@ -12361,7 +12361,7 @@
                             "a": "14:00",
                             "corso": "OP. BENESSERE ACC IeFP-3",
                             "materia": "MATEMATICA",
-                            "aula": null
+                            "aula": "P8"
                         }
                     ]
                 },
@@ -12435,7 +12435,7 @@
                             "a": "11:00",
                             "corso": "OP. RISTORAZIONE IeFP-3",
                             "materia": "Sostenibilita ambientale e transizione ecologica",
-                            "aula": null
+                            "aula": "P26"
                         },
                         {
                             "giorno": "VEN",
@@ -12509,7 +12509,7 @@
                             "a": "10:00",
                             "corso": "OP. MECCANICO IeFP-3",
                             "materia": "ITALIANO",
-                            "aula": null
+                            "aula": "P2"
                         },
                         {
                             "giorno": "VEN",
@@ -12517,7 +12517,7 @@
                             "a": "11:00",
                             "corso": "OP. ELETTRICO IeFP-3",
                             "materia": "GEO-STORIA",
-                            "aula": null
+                            "aula": "P1"
                         },
                         {
                             "giorno": "VEN",
@@ -12525,7 +12525,7 @@
                             "a": "12:00",
                             "corso": "OP. RIP. VEIC A MOTORE IeFP-3",
                             "materia": "ITALIANO",
-                            "aula": null
+                            "aula": "P24"
                         },
                         {
                             "giorno": "VEN",
@@ -12533,7 +12533,7 @@
                             "a": "13:00",
                             "corso": "OP. RIP. VEIC A MOTORE IeFP-3",
                             "materia": "ITALIANO",
-                            "aula": null
+                            "aula": "P24"
                         },
                         {
                             "giorno": "VEN",
@@ -12541,7 +12541,7 @@
                             "a": "14:00",
                             "corso": "OP. MECCANICO IeFP-3",
                             "materia": "ITALIANO(MULTIMEDIALITA')",
-                            "aula": null
+                            "aula": "P2"
                         }
                     ]
                 },
@@ -12615,7 +12615,7 @@
                             "a": "11:00",
                             "corso": "OP. ELETTRICO IeFP-3",
                             "materia": "Sostenibilita ambientale e transizione ecologica",
-                            "aula": null
+                            "aula": "P1"
                         },
                         {
                             "giorno": "GIO",
@@ -12745,7 +12745,7 @@
                             "a": "10:00",
                             "corso": "OP. RISTORAZIONE IeFP-3",
                             "materia": "GEO-STORIA",
-                            "aula": null
+                            "aula": "P26"
                         },
                         {
                             "giorno": "GIO",
@@ -12965,7 +12965,7 @@
                             "a": "13:00",
                             "corso": "OP. ELETTRICO IeFP-3",
                             "materia": "TECNOLOGIA",
-                            "aula": null
+                            "aula": "P1"
                         },
                         {
                             "giorno": "VEN",
@@ -12989,7 +12989,7 @@
                             "a": "13:00",
                             "corso": "OP. ELETTRICO IeFP-3",
                             "materia": "Sicurezza, prevenzione ed igiene sul lavoro",
-                            "aula": null
+                            "aula": "P1"
                         },
                         {
                             "giorno": "VEN",
@@ -12997,7 +12997,7 @@
                             "a": "14:00",
                             "corso": "OP. RISTORAZIONE IeFP-3",
                             "materia": "Sicurezza, prevenzione ed igiene sul lavoro",
-                            "aula": null
+                            "aula": "P26"
                         }
                     ]
                 },
@@ -13018,7 +13018,7 @@
                             "a": "11:00",
                             "corso": "OP. BENESSERE ACC IeFP-3",
                             "materia": "IRC - Cultura etica",
-                            "aula": null
+                            "aula": "P8"
                         },
                         {
                             "giorno": "GIO",
@@ -13026,7 +13026,7 @@
                             "a": "12:00",
                             "corso": "OP. BENESSERE EST IeFP-3",
                             "materia": "IRC - Cultura etica",
-                            "aula": null
+                            "aula": "P8bis"
                         },
                         {
                             "giorno": "GIO",
@@ -13034,7 +13034,7 @@
                             "a": "14:00",
                             "corso": "OP. MECCANICO IeFP-3",
                             "materia": "IRC - Cultura etica",
-                            "aula": null
+                            "aula": "P2"
                         },
                         {
                             "giorno": "VEN",
@@ -13058,7 +13058,7 @@
                             "a": "11:00",
                             "corso": "OP. RIP. VEIC A MOTORE IeFP-3",
                             "materia": "IRC - Cultura etica",
-                            "aula": null
+                            "aula": "P24"
                         },
                         {
                             "giorno": "VEN",
@@ -13066,7 +13066,7 @@
                             "a": "14:00",
                             "corso": "OP. ELETTRICO IeFP-3",
                             "materia": "IRC - Cultura etica",
-                            "aula": null
+                            "aula": "P1"
                         }
                     ]
                 },
@@ -13161,7 +13161,7 @@
                             "a": "12:00",
                             "corso": "OP. BENESSERE EST IeFP-3",
                             "materia": "PARI OPPORTUNITA'",
-                            "aula": null
+                            "aula": "P8bis"
                         }
                     ]
                 },
@@ -13251,7 +13251,7 @@
                             "a": "11:00",
                             "corso": "OP. RISTORAZIONE IeFP-3",
                             "materia": "ITALIANO",
-                            "aula": null
+                            "aula": "P26"
                         },
                         {
                             "giorno": "GIO",
@@ -13259,7 +13259,7 @@
                             "a": "12:00",
                             "corso": "OP. ELETTRICO IeFP-3",
                             "materia": "ITALIANO",
-                            "aula": null
+                            "aula": "P1"
                         },
                         {
                             "giorno": "VEN",
@@ -13283,7 +13283,7 @@
                             "a": "13:00",
                             "corso": "OP. RISTORAZIONE IeFP-3",
                             "materia": "ITALIANO",
-                            "aula": null
+                            "aula": "P26"
                         }
                     ]
                 }
@@ -13659,7 +13659,7 @@
                             "a": "09:00",
                             "materia": "ITALIANO",
                             "docente": "CILLUFFO RICCARDO",
-                            "aula": null
+                            "aula": "P8"
                         },
                         {
                             "giorno": "GIO",
@@ -13667,7 +13667,7 @@
                             "a": "10:00",
                             "materia": "MATEMATICA",
                             "docente": "FICANO AURELIO",
-                            "aula": null
+                            "aula": "P8"
                         },
                         {
                             "giorno": "GIO",
@@ -13675,7 +13675,7 @@
                             "a": "11:00",
                             "materia": "IRC - Cultura etica",
                             "docente": "SILIATO ROSSELLA VALERIA",
-                            "aula": null
+                            "aula": "P8"
                         },
                         {
                             "giorno": "GIO",
@@ -13707,7 +13707,7 @@
                             "a": "09:00",
                             "materia": "TECNOLOGIA",
                             "docente": "BONSANGUE GIUSEPPE",
-                            "aula": null
+                            "aula": "P8"
                         },
                         {
                             "giorno": "VEN",
@@ -13715,7 +13715,7 @@
                             "a": "10:00",
                             "materia": "TECNOLOGIA",
                             "docente": "BONSANGUE GIUSEPPE",
-                            "aula": null
+                            "aula": "P8"
                         },
                         {
                             "giorno": "VEN",
@@ -13723,7 +13723,7 @@
                             "a": "11:00",
                             "materia": "ITALIANO",
                             "docente": "CILLUFFO RICCARDO",
-                            "aula": null
+                            "aula": "P8"
                         },
                         {
                             "giorno": "VEN",
@@ -13739,7 +13739,7 @@
                             "a": "13:00",
                             "materia": "INGLESE",
                             "docente": "DI SALVO SIMONETTA",
-                            "aula": null
+                            "aula": "P8"
                         },
                         {
                             "giorno": "VEN",
@@ -13747,7 +13747,7 @@
                             "a": "14:00",
                             "materia": "MATEMATICA",
                             "docente": "FICANO AURELIO",
-                            "aula": null
+                            "aula": "P8"
                         }
                     ]
                 },
@@ -13869,7 +13869,7 @@
                             "a": "10:00",
                             "materia": "ITALIANO",
                             "docente": "CILLUFFO RICCARDO",
-                            "aula": null
+                            "aula": "P8bis"
                         },
                         {
                             "giorno": "GIO",
@@ -13885,7 +13885,7 @@
                             "a": "12:00",
                             "materia": "IRC - Cultura etica",
                             "docente": "SILIATO ROSSELLA VALERIA",
-                            "aula": null
+                            "aula": "P8bis"
                         },
                         {
                             "giorno": "GIO",
@@ -13933,7 +13933,7 @@
                             "a": "12:00",
                             "materia": "PARI OPPORTUNITA'",
                             "docente": "VULLO ENZA",
-                            "aula": null
+                            "aula": "P8bis"
                         },
                         {
                             "giorno": "VEN",
@@ -13941,7 +13941,7 @@
                             "a": "13:00",
                             "materia": "TECNOLOGIA",
                             "docente": "BONSANGUE GIUSEPPE",
-                            "aula": null
+                            "aula": "P8bis"
                         },
                         {
                             "giorno": "VEN",
@@ -13949,7 +13949,7 @@
                             "a": "14:00",
                             "materia": "TECNOLOGIA",
                             "docente": "BONSANGUE GIUSEPPE",
-                            "aula": null
+                            "aula": "P8bis"
                         }
                     ]
                 },
@@ -13970,7 +13970,7 @@
                             "a": "10:00",
                             "materia": "Orientamento, bilancio delle competenze e spend. p",
                             "docente": "BASILE CATERINA",
-                            "aula": null
+                            "aula": "P1"
                         },
                         {
                             "giorno": "GIO",
@@ -13978,7 +13978,7 @@
                             "a": "11:00",
                             "materia": "Sostenibilita ambientale e transizione ecologica",
                             "docente": "LERDA RAMIRO EZEQUIEL",
-                            "aula": null
+                            "aula": "P1"
                         },
                         {
                             "giorno": "GIO",
@@ -13986,7 +13986,7 @@
                             "a": "12:00",
                             "materia": "ITALIANO",
                             "docente": "ZITO SABRINA",
-                            "aula": null
+                            "aula": "P1"
                         },
                         {
                             "giorno": "GIO",
@@ -13994,7 +13994,7 @@
                             "a": "13:00",
                             "materia": "TECNOLOGIA",
                             "docente": "PIPITONE ANTONINO",
-                            "aula": null
+                            "aula": "P1"
                         },
                         {
                             "giorno": "GIO",
@@ -14002,7 +14002,7 @@
                             "a": "14:00",
                             "materia": "PARI OPPORTUNITA'",
                             "docente": "BASILE CATERINA",
-                            "aula": null
+                            "aula": "P1"
                         },
                         {
                             "giorno": "VEN",
@@ -14026,7 +14026,7 @@
                             "a": "11:00",
                             "materia": "GEO-STORIA",
                             "docente": "GRECO EGLE",
-                            "aula": null
+                            "aula": "P1"
                         },
                         {
                             "giorno": "VEN",
@@ -14034,7 +14034,7 @@
                             "a": "12:00",
                             "materia": "MATEMATICA",
                             "docente": "FICANO AURELIO",
-                            "aula": null
+                            "aula": "P1"
                         },
                         {
                             "giorno": "VEN",
@@ -14042,7 +14042,7 @@
                             "a": "13:00",
                             "materia": "Sicurezza, prevenzione ed igiene sul lavoro",
                             "docente": "PIPITONE ANTONINO",
-                            "aula": null
+                            "aula": "P1"
                         },
                         {
                             "giorno": "VEN",
@@ -14050,7 +14050,7 @@
                             "a": "14:00",
                             "materia": "IRC - Cultura etica",
                             "docente": "SILIATO ROSSELLA VALERIA",
-                            "aula": null
+                            "aula": "P1"
                         }
                     ]
                 },
@@ -14188,7 +14188,7 @@
                             "a": "12:00",
                             "materia": "TECNOLOGIA MECCANICA",
                             "docente": "DADDELLI ANGELO SALVATORE",
-                            "aula": null
+                            "aula": "P2"
                         },
                         {
                             "giorno": "GIO",
@@ -14196,7 +14196,7 @@
                             "a": "13:00",
                             "materia": "MATEMATICA",
                             "docente": "FICANO AURELIO",
-                            "aula": null
+                            "aula": "P2"
                         },
                         {
                             "giorno": "GIO",
@@ -14204,7 +14204,7 @@
                             "a": "14:00",
                             "materia": "IRC - Cultura etica",
                             "docente": "SILIATO ROSSELLA VALERIA",
-                            "aula": null
+                            "aula": "P2"
                         },
                         {
                             "giorno": "VEN",
@@ -14212,7 +14212,7 @@
                             "a": "09:00",
                             "materia": "MATEMATICA",
                             "docente": "FICANO AURELIO",
-                            "aula": null
+                            "aula": "P2"
                         },
                         {
                             "giorno": "VEN",
@@ -14220,7 +14220,7 @@
                             "a": "10:00",
                             "materia": "ITALIANO",
                             "docente": "GRECO EGLE",
-                            "aula": null
+                            "aula": "P2"
                         },
                         {
                             "giorno": "VEN",
@@ -14228,7 +14228,7 @@
                             "a": "11:00",
                             "materia": "Sostenibilita ambientale e transizione ecologica",
                             "docente": "BONSANGUE GIUSEPPE",
-                            "aula": null
+                            "aula": "P2"
                         },
                         {
                             "giorno": "VEN",
@@ -14236,7 +14236,7 @@
                             "a": "12:00",
                             "materia": "INGLESE",
                             "docente": "DI SALVO SIMONETTA",
-                            "aula": null
+                            "aula": "P2"
                         },
                         {
                             "giorno": "VEN",
@@ -14252,7 +14252,7 @@
                             "a": "14:00",
                             "materia": "ITALIANO(MULTIMEDIALITA')",
                             "docente": "GRECO EGLE",
-                            "aula": null
+                            "aula": "P2"
                         }
                     ]
                 },
@@ -14390,7 +14390,7 @@
                             "a": "12:00",
                             "materia": "INGLESE",
                             "docente": "DI SALVO SIMONETTA",
-                            "aula": null
+                            "aula": "P23"
                         },
                         {
                             "giorno": "GIO",
@@ -14398,7 +14398,7 @@
                             "a": "13:00",
                             "materia": "Orientamento, bilancio delle competenze e spend. p",
                             "docente": "BASILE CATERINA",
-                            "aula": null
+                            "aula": "P23"
                         },
                         {
                             "giorno": "GIO",
@@ -14406,7 +14406,7 @@
                             "a": "14:00",
                             "materia": "MATEMATICA",
                             "docente": "FICANO AURELIO",
-                            "aula": null
+                            "aula": "P23"
                         },
                         {
                             "giorno": "VEN",
@@ -14430,7 +14430,7 @@
                             "a": "11:00",
                             "materia": "IRC - Cultura etica",
                             "docente": "SILIATO ROSSELLA VALERIA",
-                            "aula": null
+                            "aula": "P24"
                         },
                         {
                             "giorno": "VEN",
@@ -14438,7 +14438,7 @@
                             "a": "12:00",
                             "materia": "ITALIANO",
                             "docente": "GRECO EGLE",
-                            "aula": null
+                            "aula": "P24"
                         },
                         {
                             "giorno": "VEN",
@@ -14446,7 +14446,7 @@
                             "a": "13:00",
                             "materia": "ITALIANO",
                             "docente": "GRECO EGLE",
-                            "aula": null
+                            "aula": "P24"
                         },
                         {
                             "giorno": "VEN",
@@ -14475,7 +14475,7 @@
                             "a": "10:00",
                             "materia": "GEO-STORIA",
                             "docente": "MEGNA ROBERTA",
-                            "aula": null
+                            "aula": "P26"
                         },
                         {
                             "giorno": "GIO",
@@ -14483,7 +14483,7 @@
                             "a": "11:00",
                             "materia": "ITALIANO",
                             "docente": "ZITO SABRINA",
-                            "aula": null
+                            "aula": "P26"
                         },
                         {
                             "giorno": "GIO",
@@ -14523,7 +14523,7 @@
                             "a": "10:00",
                             "materia": "MATEMATICA",
                             "docente": "FICANO AURELIO",
-                            "aula": null
+                            "aula": "P26"
                         },
                         {
                             "giorno": "VEN",
@@ -14531,7 +14531,7 @@
                             "a": "11:00",
                             "materia": "Sostenibilita ambientale e transizione ecologica",
                             "docente": "GERACI FABRIZIO",
-                            "aula": null
+                            "aula": "P26"
                         },
                         {
                             "giorno": "VEN",
@@ -14539,7 +14539,7 @@
                             "a": "12:00",
                             "materia": "TECNOLOGIA ALIMENTARE",
                             "docente": "BONSANGUE GIUSEPPE",
-                            "aula": null
+                            "aula": "P26"
                         },
                         {
                             "giorno": "VEN",
@@ -14547,7 +14547,7 @@
                             "a": "13:00",
                             "materia": "ITALIANO",
                             "docente": "ZITO SABRINA",
-                            "aula": null
+                            "aula": "P26"
                         },
                         {
                             "giorno": "VEN",
@@ -14555,7 +14555,7 @@
                             "a": "14:00",
                             "materia": "Sicurezza, prevenzione ed igiene sul lavoro",
                             "docente": "PIPITONE ANTONINO",
-                            "aula": null
+                            "aula": "P26"
                         }
                     ]
                 },
